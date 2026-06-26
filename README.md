@@ -52,7 +52,7 @@ The dataset was checked for missing values across all columns.
 | traffic_source   |             24 | Missing values were retained/labelled as "Unknown" if required for analysis.                    |
 | device_type      |             18 | Missing values were retained/labelled as "Unknown".                                             |
 | engagement_score |             14 | Missing values were left blank since they are not required for the primary experiment analysis. |
-| days_to_convert  |           1328 | This is expected because only converted users have a conversion time. No cleaning was required. |
+| days_to_convert  |           1336 | This is expected because only converted users have a conversion time. No cleaning was required. |
 
 ### 2. Experiment Group Counts
 
